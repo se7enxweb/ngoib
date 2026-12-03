@@ -1,7 +1,7 @@
 {
     "name": "netgen/ngoib",
-    "description": "Netgen OIB is a simple eZ Publish extension that provides a datatype that validates and stores a personal identification number of Croatian citizens.",
-    "type": "ezpublish-legacy-extension",
+    "description": "Netgen OIB is a simple eZ Publish extension that provides a datatype that validates and stores a personal identification number of Croatian citizens. Official Community Project: usable with Exponential 6 after review; not yet in the App Store.",
+    "type": "exponential-extension",
     "license": "GPL-2.0",
     "authors": [
         {
@@ -12,5 +12,8 @@
     "minimum-stability": "dev",
     "require": {
         "ezsystems/ezpublish-legacy-installer": "*"
+    },
+    "extra": {
+        "exponential": { "status": "community" }
     }
 }
